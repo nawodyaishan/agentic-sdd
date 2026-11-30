@@ -141,6 +141,28 @@ class CoreWorkflowTextTests(unittest.TestCase):
         self.assertIn("changed behavior", text)
         self.assertRegex(text, r"risk[- ]relevant review points")
 
+    def test_lean_implementation_skill_is_packaged_with_its_safety_floor(self):
+        path = SKILLS / "agentic-sdd-lean-implementation/SKILL.md"
+        self.assertTrue(path.is_file(), "missing lean-implementation skill")
+        text = " ".join(path.read_text().split())
+        self.assertIn("name: agentic-sdd-lean-implementation", text)
+        self.assertRegex(text, r"approved batch or direct fix.*over-engineering")
+        # Scope non-goal: never renegotiates scope, documents or approval gates.
+        self.assertIn("Never re-negotiate scope, never edit `spec.md`, `plan.md` or `tasks.md`", text)
+        self.assertIn("never change an approval gate or batch boundary", text)
+        # Never-trim list, including unstated bad input at boundaries.
+        self.assertIn("Validation at trust boundaries", text)
+        self.assertIn("Error handling that prevents data loss", text)
+        self.assertIn("Security. Accessibility. Any test `tasks.md` requires.", text)
+        self.assertIn("garbage numbers, malformed rows, empty or null bodies", text)
+        # Higher-risk paths keep full handling; only the reuse steps apply.
+        self.assertIn("authentication, money, parsing or ingesting external data", text)
+        self.assertIn("production infrastructure", text)
+        self.assertIn("No new dependency for a few lines", text)
+        self.assertIn("one small focused test", text)
+        # Inspiration credit appears exactly once, as a single line.
+        self.assertEqual(text.count("Ponytail"), 1)
+
     def test_getting_started_has_three_bounded_worked_paths(self):
         guide = ROOT / "docs/getting-started.md"
         self.assertTrue(guide.is_file(), "missing concise core onboarding guide")

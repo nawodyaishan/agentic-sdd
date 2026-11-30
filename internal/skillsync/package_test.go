@@ -15,7 +15,7 @@ import (
 var canonicalSkills = []string{
 	"agentic-sdd-architecture-review", "agentic-sdd-bootstrap", "agentic-sdd-debugging",
 	"agentic-sdd-drift-retro", "agentic-sdd-grill-me", "agentic-sdd-grilling",
-	"agentic-sdd-handoff", "agentic-sdd-implement", "agentic-sdd-plan",
+	"agentic-sdd-handoff", "agentic-sdd-implement", "agentic-sdd-lean-implementation", "agentic-sdd-plan",
 	"agentic-sdd-questionnaire", "agentic-sdd-research-spec", "agentic-sdd-router", "agentic-sdd-spec",
 	"agentic-sdd-tasks", "agentic-sdd-teach", "agentic-sdd-verification-review",
 	"agentic-sdd-wait-what", "agentic-sdd-writing-for-agents",
@@ -32,7 +32,7 @@ func TestCanonicalDistributionIncludesDebuggingAndSiblingReferences(t *testing.T
 			t.Fatal(err)
 		}
 		if !reflect.DeepEqual(names, canonicalSkills) {
-			t.Fatalf("%q discovery = %v, want the complete eighteen-skill distribution", repo, names)
+			t.Fatalf("%q discovery = %v, want the complete nineteen-skill distribution", repo, names)
 		}
 		checkPackageLinks(t, source)
 	}

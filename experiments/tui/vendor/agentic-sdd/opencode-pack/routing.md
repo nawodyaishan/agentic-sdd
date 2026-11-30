@@ -94,7 +94,7 @@ The writer list is derived from profile frontmatter, so a permission change upda
 ## CLI usage
 
 ```text
-asdx-core [preview|apply]                              # 18 core skills only
+asdx-core [preview|apply]                              # 19 core skills only
 asdx-core [preview|apply] --with-opencode              # + agentic-sdd-orchestrate, + 14 agent profiles
 asdx-core [preview|apply] --with-opencode --opencode-free-first
                                                          # + the 4 Free-first writer/test profiles

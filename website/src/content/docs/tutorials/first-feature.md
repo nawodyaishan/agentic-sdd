@@ -22,7 +22,7 @@ asdx-core preview --home "$demo_home"
 ```
 
 - **Prerequisites:** `asdx-core` installed (see [Installation](../getting-started/installation.md)). No provider credentials or network access are required for this CLI check.
-- **Effects:** Read-only. Prints version metadata and previews installing the 18 core skills into `"$demo_home"` without writing files.
+- **Effects:** Read-only. Prints version metadata and previews installing the 19 core skills into `"$demo_home"` without writing files.
 - **Expected result:** Both commands exit `0`; `"$demo_home"` remains empty.
 - **Cleanup:** Remove the temporary directory:
 
@@ -166,4 +166,4 @@ At the `awaiting human review` checkpoint, separate **inspecting**, **accepting*
 - Need a tiny fix with no `specs/` directory? See the [Direct fix tutorial](./direct-fix.md).
 - Keep a durable local trail for one batch with [execution runs](../how-to/execution.md), which record the brief, check evidence, and review package without changing approvals.
 - Review the core terms in [Core concepts](../introduction/concepts.md).
-- Browse all 18 core skills in the [Skill catalog](../reference/skills.md) or command contracts in the [CLI reference](../reference/cli.md).
+- Browse all 19 core skills in the [Skill catalog](../reference/skills.md) or command contracts in the [CLI reference](../reference/cli.md).

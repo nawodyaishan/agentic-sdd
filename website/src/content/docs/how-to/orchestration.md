@@ -3,16 +3,16 @@ title: Orchestrate optional specialist agents
 description: Enable the optional OpenCode pack, issue bounded briefs, inspect child claims and apply manual fallback.
 ---
 
-Use this guide when you explicitly want one main OpenCode agent to delegate bounded tasks to specialist subagents. The default Agentic-SDD setup installs only the 18 core portable skills in [the skill catalog](../reference/skills.md) for single-agent work.
+Use this guide when you explicitly want one main OpenCode agent to delegate bounded tasks to specialist subagents. The default Agentic-SDD setup installs only the 19 core portable skills in [the skill catalog](../reference/skills.md) for single-agent work.
 
 Nothing in this workflow creates automatic model failover, an operating-system sandbox, or a substitute for human approval (`opencode-pack/skills/agentic-sdd-orchestrate/SKILL.md`).
 
 ## Enable the optional OpenCode pack
 
-Check what will change before writing any files. Bare `asdx-core` previews the 18 core skills only, while `--with-opencode` selects the optional pack in `opencode-pack/` (`cmd/agentic-sdd/main.go`, `internal/skillsync/sync.go`):
+Check what will change before writing any files. Bare `asdx-core` previews the 19 core skills only, while `--with-opencode` selects the optional pack in `opencode-pack/` (`cmd/agentic-sdd/main.go`, `internal/skillsync/sync.go`):
 
 ```sh
-# Read-only preview: 18 core skills + agentic-sdd-orchestrate + 14 agent profiles
+# Read-only preview: 19 core skills + agentic-sdd-orchestrate + 14 agent profiles
 asdx-core preview --with-opencode
 
 # Isolated scratch preview (writes nothing; safe for checking paths)

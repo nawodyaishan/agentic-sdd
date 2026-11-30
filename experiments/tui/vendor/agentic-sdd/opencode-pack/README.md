@@ -1,6 +1,6 @@
 # OpenCode orchestration pack (optional)
 
-This directory is the optional, opt-in OpenCode pack delivered by the `asdx-core` CLI. It is separate from `skills-files/` (the 18 default core skills) and from `integrations/opencode/` (the legacy Feature 005/006/007 experimental harness resources). Nothing here is embedded in the core install and nothing is written until you pass `--with-opencode`.
+This directory is the optional, opt-in OpenCode pack delivered by the `asdx-core` CLI. It is separate from `skills-files/` (the 19 default core skills) and from `integrations/opencode/` (the legacy Feature 005/006/007 experimental harness resources). Nothing here is embedded in the core install and nothing is written until you pass `--with-opencode`.
 
 ## What it contains
 
@@ -45,7 +45,7 @@ opencode-pack/
 
 ```bash
 asdx-core preview --with-opencode                       # default: show the plan, write nothing
-asdx-core apply   --with-opencode                       # 18 core skills + orchestrate + 14 profiles
+asdx-core apply   --with-opencode                       # 19 core skills + orchestrate + 14 profiles
 asdx-core preview --with-opencode --opencode-free-first  # also plan the 4 Free-first profiles
 asdx-core apply   --with-opencode --opencode-free-first  # back up and replace them too
 ```

@@ -73,8 +73,8 @@ func TestInventoryEmbeddedCoreOnly(t *testing.T) {
 	}
 
 	wantSkills := inventoryEmbeddedSkillIDs(t)
-	if len(wantSkills) != 18 {
-		t.Fatalf("embedded core distribution changed: %d skills, want 18", len(wantSkills))
+	if len(wantSkills) != 19 {
+		t.Fatalf("embedded core distribution changed: %d skills, want 19", len(wantSkills))
 	}
 	if !reflect.DeepEqual(inv.SkillIDs, wantSkills) {
 		t.Fatalf("SkillIDs = %v, want %v", inv.SkillIDs, wantSkills)
@@ -133,8 +133,8 @@ func TestInventoryEmbeddedPackAndPresets(t *testing.T) {
 	if err != nil {
 		t.Fatalf("InspectSelection pack: %v", err)
 	}
-	if len(inv.SkillIDs) != 19 {
-		t.Fatalf("SkillIDs = %d, want 19 with the optional pack", len(inv.SkillIDs))
+	if len(inv.SkillIDs) != 20 {
+		t.Fatalf("SkillIDs = %d, want 20 with the optional pack", len(inv.SkillIDs))
 	}
 	if !reflect.DeepEqual(inv.SkillIDs, wantSkills) {
 		t.Fatalf("SkillIDs = %v, want %v", inv.SkillIDs, wantSkills)

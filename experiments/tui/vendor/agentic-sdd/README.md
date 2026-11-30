@@ -6,7 +6,7 @@
 [![CI](https://img.shields.io/github/actions/workflow/status/nawodyaishan/agentic-sdd/ci.yml?label=CI)](https://github.com/nawodyaishan/agentic-sdd/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
-Agentic SDD is an open-source toolkit of **18 portable core engineering
+Agentic SDD is an open-source toolkit of **19 portable core engineering
 skills** plus an optional OpenCode pack, delivered by a preview-first Go CLI
 (`asdx-core`) and a terminal UI companion (`asdx`). It helps one main coding
 agent scope work, keep human approval explicit, verify with real checks, and
@@ -79,7 +79,7 @@ rmdir "$preview_home"
 ```
 
 If you built from source, run the command above with `./bin/asdx-core` instead.
-Expected: **18 core skills** for each of the four client destinations, a
+Expected: **19 core skills** for each of the four client destinations, a
 `Preview only.` notice, and an optional TTY summary; nothing is created inside
 `$preview_home`, so `rmdir` succeeds only while it is empty. **Stop here** —
 nothing was installed. To install into your own client directories, use the

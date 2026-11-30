@@ -1323,7 +1323,7 @@ func b2ReachableHomeText(app tui.App) string {
 }
 
 // b2ShowsCount reports whether the rendered text states a labeled count. It
-// accepts either order ("Skills: 19" or "19 skills") so the assertion is about
+// accepts either order ("Skills: 20" or "20 skills") so the assertion is about
 // the reported number, not about one label layout.
 func b2ShowsCount(rendered, noun string, count int) bool {
 	quoted := regexp.QuoteMeta(noun)

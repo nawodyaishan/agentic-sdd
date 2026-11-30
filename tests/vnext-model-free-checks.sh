@@ -62,18 +62,18 @@ else
   bad preview-no-write "preview output or empty-home check failed"
 fi
 
-# 4. Apply installs 18 skills into each of four clients (72 copies)
+# 4. Apply installs 19 skills into each of four clients (76 copies)
 if "$CLI" apply --home "$H" >/tmp/qa-apply1 2>&1; then
   total=$(find "$H/.agents/skills" "$H/.codex/skills" "$H/.claude/skills" \
     "$H/.gemini/antigravity-cli/skills" -name SKILL.md 2>/dev/null | wc -l | tr -d ' ')
   links=$(find "$H/.agents" "$H/.codex" "$H/.claude" "$H/.gemini" -type l 2>/dev/null | wc -l | tr -d ' ')
-  if [ "$total" = 72 ] && [ "$links" = 0 ]; then
-    ok apply-72-zero-links
+  if [ "$total" = 76 ] && [ "$links" = 0 ]; then
+    ok apply-76-zero-links
   else
-    bad apply-72-zero-links "SKILL.md=$total symlinks=$links"
+    bad apply-76-zero-links "SKILL.md=$total symlinks=$links"
   fi
 else
-  bad apply-72-zero-links "apply failed"
+  bad apply-76-zero-links "apply failed"
 fi
 
 # 5. Second apply is a no-op

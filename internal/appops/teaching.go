@@ -116,6 +116,13 @@ var teachingRegistry = []TeachingCard{
 		Caveat:  TeachingSkillCaveat,
 	},
 	{
+		ID: "agentic-sdd-lean-implementation", DisplayName: "Lean Implementation", Kind: TeachingKindSkill, Group: "Implement/debug",
+		Purpose: "Keep an approved batch or direct fix small and reuse-first without weakening safety.",
+		When:    "Code is being written inside authorized work and the diff risks growing past the task.",
+		Example: "Use `agentic-sdd-lean-implementation` for this batch: reuse what exists and keep the diff minimal.",
+		Caveat:  TeachingSkillCaveat,
+	},
+	{
 		ID: "agentic-sdd-debugging", DisplayName: "Failure Diagnosis", Kind: TeachingKindSkill, Group: "Implement/debug",
 		Purpose: "Diagnose errors, failing tests and unexpected behavior, separating evidence from hypotheses.",
 		When:    "Something is broken or intermittent and the cause is not yet established.",

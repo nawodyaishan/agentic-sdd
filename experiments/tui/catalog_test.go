@@ -94,14 +94,14 @@ func TestLoadCatalogReadOnly(t *testing.T) {
 		t.Fatalf("LoadCatalog: %v", err)
 	}
 
-	if cat.SkillCount() != 19 {
-		t.Errorf("SkillCount = %d, want 19 (18 core skills plus the pack skill)", cat.SkillCount())
+	if cat.SkillCount() != 20 {
+		t.Errorf("SkillCount = %d, want 20 (19 core skills plus the pack skill)", cat.SkillCount())
 	}
 	if cat.ProfileCount() != 18 {
 		t.Errorf("ProfileCount = %d, want 18 (14 pack profiles plus 4 presets)", cat.ProfileCount())
 	}
-	if len(cat.Items) != 37 {
-		t.Errorf("len(Items) = %d, want 37", len(cat.Items))
+	if len(cat.Items) != 38 {
+		t.Errorf("len(Items) = %d, want 38", len(cat.Items))
 	}
 	if !filepath.IsAbs(cat.Home) {
 		t.Errorf("Catalog.Home = %q, want an absolute path", cat.Home)
@@ -158,8 +158,8 @@ func TestLoadCatalogCoreOnly(t *testing.T) {
 	if err != nil {
 		t.Fatalf("LoadCatalog: %v", err)
 	}
-	if cat.SkillCount() != 18 || cat.ProfileCount() != 0 {
-		t.Fatalf("counts = %d skills, %d profiles; want 18 and 0", cat.SkillCount(), cat.ProfileCount())
+	if cat.SkillCount() != 19 || cat.ProfileCount() != 0 {
+		t.Fatalf("counts = %d skills, %d profiles; want 19 and 0", cat.SkillCount(), cat.ProfileCount())
 	}
 }
 

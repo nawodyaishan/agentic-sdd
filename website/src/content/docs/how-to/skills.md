@@ -3,11 +3,11 @@ title: Install and manage skills
 description: Preview, install and update core skills across supported clients using the CLI, TUI client selection or guided wizard.
 ---
 
-Install or update the 18 core Agentic-SDD skills using the actual entrypoints available in `asdx-core` and `asdx`.
+Install or update the 19 core Agentic-SDD skills using the actual entrypoints available in `asdx-core` and `asdx`.
 
 ## Core unit and entrypoints
 
-Agentic-SDD installs the **18 core skills** (`skills-files/`) as a complete unit across any selected destination—there is no per-skill install flag. See the [Skill catalog](../reference/skills.md) for the full list and [Supported clients](../introduction/clients.md) for the four destination paths (`agents`, `codex`, `claude`, `agy`).
+Agentic-SDD installs the **19 core skills** (`skills-files/`) as a complete unit across any selected destination—there is no per-skill install flag. See the [Skill catalog](../reference/skills.md) for the full list and [Supported clients](../introduction/clients.md) for the four destination paths (`agents`, `codex`, `claude`, `agy`).
 
 How you select clients and defaults depends on which entrypoint you run:
 

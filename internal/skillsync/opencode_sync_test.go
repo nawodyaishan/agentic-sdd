@@ -15,7 +15,7 @@ import (
 func TestDefaultIsolationAndPreviewNoWrite(t *testing.T) {
 	home := t.TempDir()
 
-	// 1. Default preview and apply: only the 18 core skills, never touches ~/.config/opencode.
+	// 1. Default preview and apply: only the 19 core skills, never touches ~/.config/opencode.
 	var previewOut bytes.Buffer
 	if err := Sync("", home, false, &previewOut); err != nil {
 		t.Fatalf("default preview failed: %v", err)
@@ -95,15 +95,15 @@ func TestApplyWithOpenCodeAdditive(t *testing.T) {
 		t.Fatalf("agentic-sdd-orchestrate or skills unexpectedly placed in ~/.config/opencode/skills: %v", err)
 	}
 
-	// 2. All 19 skills installed across 4 client skill targets.
+	// 2. All 20 skills installed across 4 client skill targets.
 	targets := clientTargets(home)
 	for _, target := range targets {
 		entries, err := os.ReadDir(target.path)
 		if err != nil {
 			t.Fatalf("read %s: %v", target.path, err)
 		}
-		if len(entries) != 19 {
-			t.Fatalf("target %s has %d entries, want 19", target.name, len(entries))
+		if len(entries) != 20 {
+			t.Fatalf("target %s has %d entries, want 20", target.name, len(entries))
 		}
 		orchDir := filepath.Join(target.path, "agentic-sdd-orchestrate")
 		info, err := os.Stat(orchDir)
