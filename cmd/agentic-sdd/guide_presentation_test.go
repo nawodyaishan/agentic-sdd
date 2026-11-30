@@ -65,9 +65,9 @@ func TestGuidePresentationEmbeddedPackReview(t *testing.T) {
 		"Claude Code",
 		"Antigravity",
 		"OpenCode profiles",
-		"19 unique skills across four destinations: 76 entries",
+		"20 unique skills across four destinations: 80 entries",
 		"18 profile files: 18 entries",
-		"94 managed entries: 94 will change, 0 already match.",
+		"98 managed entries: 98 will change, 0 already match.",
 		"Install these changes? [y/N/b=change options]:",
 		filepath.Join(absHome, ".agents", "skills"),
 		filepath.Join(absHome, ".codex", "skills"),
@@ -314,7 +314,7 @@ func TestGuidePresentationReviewBackChangesOptions(t *testing.T) {
 		t.Fatalf("code=%d stderr=%q", code, errOut)
 	}
 	for _, want := range []string{
-		"94 managed entries: 94 will change, 0 already match.",
+		"98 managed entries: 98 will change, 0 already match.",
 		fmt.Sprintf("%d managed entries: %d will change, 0 already match.", coreEntries, coreEntries),
 		"Core-only selection: no profiles selected.",
 		fmt.Sprintf("Installed %d managed entries.", coreEntries),

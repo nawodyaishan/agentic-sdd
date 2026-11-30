@@ -3,7 +3,7 @@ title: Agentic-SDD
 description: Spec-driven engineering skills and preview-first installer for coding agents, with human approval and bounded verification.
 ---
 
-Agentic-SDD is an open-source toolkit of **18 portable core engineering skills** (`skills-files/`) plus an **optional OpenCode orchestration pack** (`opencode-pack/`), delivered by a preview-first Go CLI (`asdx-core`) and terminal UI companion (`asdx`). It helps you scope work clearly, keep human approval explicit, verify changes with real checks, and learn as you build.
+Agentic-SDD is an open-source toolkit of **19 portable core engineering skills** (`skills-files/`) plus an **optional OpenCode orchestration pack** (`opencode-pack/`), delivered by a preview-first Go CLI (`asdx-core`) and terminal UI companion (`asdx`). It helps you scope work clearly, keep human approval explicit, verify changes with real checks, and learn as you build.
 
 Created and maintained by [Nawodya Ishan](https://github.com/nawodyaishan) · [Contributing](contributing/development.md).
 

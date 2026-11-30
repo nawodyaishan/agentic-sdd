@@ -80,7 +80,7 @@ The restore itself goes back through `installChangesWithHook` with `operation.ki
 
 ## What delegation actually installs
 
-The pack is optional and separate from the 18 core skills:
+The pack is optional and separate from the 19 core skills:
 
 - `--with-opencode` installs `agentic-sdd-orchestrate` into every selected client skill directory and copies `opencode-pack/agents/*.md` into `~/.config/opencode/agents`.
 - `adapters/` is not installed by that flag; those are fleet-only render sources. `presets/` is installed only with `--opencode-free-first`. `TestWithOpenCodeExcludesFleetAdapters` pins the adapter exclusion.

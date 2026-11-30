@@ -30,8 +30,8 @@ See the [CLI reference](../reference/cli.md) and [TUI reference](../reference/tu
 
 | Setup choice | What gets installed | Choose this if… |
 |---|---|---|
-| **Core skills only** | 18 portable skills (`skills-files/`) | You use Codex, Claude Code, Antigravity CLI, or OpenCode with **one main coding agent** and want minimal setup. |
-| **Core + OpenCode pack** (`--with-opencode`) | 18 core skills + `agentic-sdd-orchestrate` + 14 OpenCode v2 profiles (`opencode-pack/agents/`) | You use OpenCode and want optional subagent roles (review, diagnosis, test design, research, implementation). |
+| **Core skills only** | 19 portable skills (`skills-files/`) | You use Codex, Claude Code, Antigravity CLI, or OpenCode with **one main coding agent** and want minimal setup. |
+| **Core + OpenCode pack** (`--with-opencode`) | 19 core skills + `agentic-sdd-orchestrate` + 14 OpenCode v2 profiles (`opencode-pack/agents/`) | You use OpenCode and want optional subagent roles (review, diagnosis, test design, research, implementation). |
 | **Core + OpenCode pack + Free-first presets** (`--with-opencode --opencode-free-first`) | Everything above + 4 Free-first implement/test preset profiles (`opencode-pack/presets/free-first/`) | You want the pack and prefer the 4 routine implement/test profiles preset to try `opencode/deepseek-v4.1-flash-free` first. |
 
 - You can start with **core skills only** and add `--with-opencode` later at any time.

@@ -75,7 +75,7 @@ Measured facts for this checkout (not guarantees):
 
 | Fact | Value |
 |---|---|
-| Catalog rows from the embedded assets | 19 skills (18 core + 1 pack) and 18 profiles with `--opencode-free-first` (14 profiles without the presets) |
+| Catalog rows from the embedded assets | 20 skills (19 core + 1 pack) and 18 profiles with `--opencode-free-first` (14 profiles without the presets) |
 | External modules pinned in `experiments/tui/go.mod` | 20 (4 direct + 16 indirect) |
 | `go.sum` lines | 48 |
 | Built `tui-spike` binary (`-trimpath`) | 6.6 MB, including embedded skills |

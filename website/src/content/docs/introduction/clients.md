@@ -13,10 +13,10 @@ Treat every destination above as a separate per-client skills folder under the r
 
 | Target ID | Client / surface | Destination under `--home` | Default core | With `--with-opencode` |
 |---|---|---|---|---|
-| `agents` | OpenCode and shared agents | `<home>/.agents/skills` | 18 core skills | + `agentic-sdd-orchestrate` |
-| `codex` | Codex | `<home>/.codex/skills` | 18 core skills | + `agentic-sdd-orchestrate` |
-| `claude` | Claude Code | `<home>/.claude/skills` | 18 core skills | + `agentic-sdd-orchestrate` |
-| `agy` | Antigravity CLI | `<home>/.gemini/antigravity-cli/skills` | 18 core skills | + `agentic-sdd-orchestrate` |
+| `agents` | OpenCode and shared agents | `<home>/.agents/skills` | 19 core skills | + `agentic-sdd-orchestrate` |
+| `codex` | Codex | `<home>/.codex/skills` | 19 core skills | + `agentic-sdd-orchestrate` |
+| `claude` | Claude Code | `<home>/.claude/skills` | 19 core skills | + `agentic-sdd-orchestrate` |
+| `agy` | Antigravity CLI | `<home>/.gemini/antigravity-cli/skills` | 19 core skills | + `agentic-sdd-orchestrate` |
 | `opencode-agents` | OpenCode v2 agent profiles | `<home>/.config/opencode/agents` | Not touched | 14 `.md` profiles (+ 4 presets with `--opencode-free-first`) |
 
 Destination rules enforced by `internal/skillsync/sync.go` and `internal/skillsync/clients.go`:
@@ -40,7 +40,7 @@ See [Manage skills](../how-to/skills.md) for practical install and update steps.
 
 | Layer | Source in repo | What it adds | Client scope |
 |---|---|---|---|
-| **Core skills** | `skills-files/` | 18 portable `SKILL.md` directories | All four skill destinations |
+| **Core skills** | `skills-files/` | 19 portable `SKILL.md` directories | All four skill destinations |
 | **Optional OpenCode pack** | `opencode-pack/skills/`, `opencode-pack/agents/` | `agentic-sdd-orchestrate` + 14 OpenCode v2 `.md` profiles | Skill destinations + OpenCode `~/.config/opencode/agents` |
 | **Optional Free-first presets** | `opencode-pack/presets/free-first/` | 4 implement/test profile presets (`sdd-implement-1`, `sdd-implement-2`, `sdd-test-implement-1`, `sdd-test-implement-2`) | OpenCode `~/.config/opencode/agents` (requires `--with-opencode`) |
 

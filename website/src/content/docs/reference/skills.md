@@ -1,6 +1,6 @@
 ---
 title: Skill catalog
-description: "The 18 portable core skills plus the optional orchestration skill: categories, entry points, and where each normative instruction lives."
+description: "The 19 portable core skills plus the optional orchestration skill: categories, entry points, and where each normative instruction lives."
 ---
 
 Source-derived skill and reference facts. The normative instructions remain in the packaged `SKILL.md` files; this page groups skills for lookup without copying their bodies.
@@ -32,6 +32,7 @@ Use these skills after approval (or for a bounded direct fix) to implement chang
 | Skill | What it is for | Normative source |
 |---|---|---|
 | `agentic-sdd-implement` | Implements one approved batch or one bounded direct fix and runs focused verification. | [`skills-files/agentic-sdd-implement/SKILL.md`](../../../../../skills-files/agentic-sdd-implement/SKILL.md) |
+| `agentic-sdd-lean-implementation` | Keeps an approved batch or direct fix small and reuse-first without weakening safety. | [`skills-files/agentic-sdd-lean-implementation/SKILL.md`](../../../../../skills-files/agentic-sdd-lean-implementation/SKILL.md) |
 | `agentic-sdd-debugging` | Diagnoses errors, failing tests, and intermittent failures while separating evidence from hypotheses before fixing. | [`skills-files/agentic-sdd-debugging/SKILL.md`](../../../../../skills-files/agentic-sdd-debugging/SKILL.md) |
 | `agentic-sdd-drift-retro` | Reconciles material drift back to canonical sources and records useful lessons without routine status bloat. | [`skills-files/agentic-sdd-drift-retro/SKILL.md`](../../../../../skills-files/agentic-sdd-drift-retro/SKILL.md) |
 
@@ -70,7 +71,7 @@ The optional `agentic-sdd-orchestrate` skill is installed only with `--with-open
 <!-- generated:reference/skills:start -->
 ## Core skills
 
-18 skills are defined in `skills-files/`, one directory with a `SKILL.md` each. The default `asdx-core apply` selection (also reachable through the `agentic-sdd` wrapper) selects this set without any opt-in pack flag.
+19 skills are defined in `skills-files/`, one directory with a `SKILL.md` each. The default `asdx-core apply` selection (also reachable through the `agentic-sdd` wrapper) selects this set without any opt-in pack flag.
 
 | Skill ID | Model-invocable | Description |
 | --- | --- | --- |
@@ -82,6 +83,7 @@ The optional `agentic-sdd-orchestrate` skill is installed only with `--with-open
 | `agentic-sdd-grilling` | yes | Challenge a plan on request, or clarify consequential behavior, scope or risk when an unresolved decision blocks authorized work. |
 | `agentic-sdd-handoff` | no | Prepare a sanitized canonical-first transfer when the user requests a handoff or repository guidance requires a session handover. |
 | `agentic-sdd-implement` | yes | Implement one approved batch, or one direct fix, with assigned specialist guidance loaded in the main agent and focused verification. |
+| `agentic-sdd-lean-implementation` | yes | Keep implementation small and reuse-first when writing or changing code inside an already-approved batch or direct fix and the diff risks over-engineering. |
 | `agentic-sdd-plan` | yes | Draft a feature plan from the draft spec with specialist and tool assignments, then continue to tasks for one combined approval. |
 | `agentic-sdd-questionnaire` | yes | Prepare a recipient-specific discovery questionnaire when another person holds needed knowledge, or reconcile returned answers with source requirements. |
 | `agentic-sdd-research-spec` | yes | Resolve a named, consequential fact blocking an SDD stage (spec, plan, tasks, review, debugging or direct fix) and return to that stage; an explicit broad request must still name the affected SDD decision. Not for generic research, topic reports, background delegation or mandatory research files. |
@@ -93,7 +95,7 @@ The optional `agentic-sdd-orchestrate` skill is installed only with `--with-open
 | `agentic-sdd-wait-what` | no | Re-explain the current proposal, progress or decision in plain language when explicitly asked. |
 | `agentic-sdd-writing-for-agents` | yes | Write or maintain agent-consumed skills, instruction files and references with precise triggers, progressive disclosure and observable completion criteria. |
 
-4 of 18 core skills declare `disable-model-invocation: true` and are explicitly invocable only: `agentic-sdd-grill-me`, `agentic-sdd-handoff`, `agentic-sdd-teach`, `agentic-sdd-wait-what`.
+4 of 19 core skills declare `disable-model-invocation: true` and are explicitly invocable only: `agentic-sdd-grill-me`, `agentic-sdd-handoff`, `agentic-sdd-teach`, `agentic-sdd-wait-what`.
 
 ## Optional orchestration skill
 
@@ -107,10 +109,10 @@ The optional `agentic-sdd-orchestrate` skill is installed only with `--with-open
 
 | Class | Source root | Count |
 | --- | --- | --- |
-| Core skills | `skills-files/` | 18 |
+| Core skills | `skills-files/` | 19 |
 | Optional orchestration skills | `opencode-pack/skills/` | 1 |
 
 ## Source evidence
 
-Facts above are parsed from 19 `SKILL.md` files with the pinned `yaml` parser; fingerprints are recorded in the documentation manifest. This block describes repository source, not the installation state of any machine.
+Facts above are parsed from 20 `SKILL.md` files with the pinned `yaml` parser; fingerprints are recorded in the documentation manifest. This block describes repository source, not the installation state of any machine.
 <!-- generated:reference/skills:end -->

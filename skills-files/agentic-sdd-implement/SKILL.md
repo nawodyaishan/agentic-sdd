@@ -38,6 +38,8 @@ Implement the fix, select checks from the [testing guidance](../agentic-sdd-rout
 
 ## Both paths
 
+While writing code on either path, apply `agentic-sdd-lean-implementation`: the smallest change that fully satisfies the authorized work, reusing what already exists, without trimming boundary validation, error handling or required tests.
+
 Lead the completion summary with changed behavior and actual checks. Include
 risk-relevant review points, limitations and the next permitted action; keep it
 proportional to the change, not another review loop.

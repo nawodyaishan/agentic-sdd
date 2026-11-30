@@ -28,14 +28,14 @@
       "sources": [
         {
           "path": "website/src/content/docs/index.md",
-          "sha256": "268ec9dd72ba94804d1cfa6f9461bdea0e31087ed7e16d6e1a5f6f6834b2cf8d"
+          "sha256": "b42a325760aad380d7d9c8858a658696b73d608c4377dfb01ee49d4f07761d8d"
         },
         {
           "path": "website/src/maintainer.mjs",
           "sha256": "465a7bb00705ebadeff875d9ccf1b62eecc6dbc706c94dc25a6f774d93cb0ecd"
         }
       ],
-      "reviewDigest": "45231721f4a86aac7b3993c54bb71242b2eda67b4c758f6d3bda31f3df0c755d",
+      "reviewDigest": "a5d91ebc1ca2b8389eb268b0dcd7b350a00f426330af173d5ba24ba2fb0d4642",
       "appliesTo": "unreleased",
       "reviewStatus": "unreviewed"
     },
@@ -51,10 +51,10 @@
       "sources": [
         {
           "path": "website/src/content/docs/introduction/concepts.md",
-          "sha256": "6c0a4349f35e1ba83b5a033b7e421762b9d64d70680f93b4564bb20bef1bd7c9"
+          "sha256": "1c891d6151992a7421c17374dc4017267fc423878a126f743b4ab1744807e169"
         }
       ],
-      "reviewDigest": "b0507d9d0eb5f9d1f75fbe7f59ec424a0b03979fb3c7a97c8e39a44f3564415c",
+      "reviewDigest": "80bddd7cbcbbf74dcadbdc378c325042d5d80a01161cd69f773b03279510bd1f",
       "appliesTo": "unreleased",
       "reviewStatus": "unreviewed"
     },
@@ -87,10 +87,10 @@
         },
         {
           "path": "website/src/content/docs/introduction/clients.md",
-          "sha256": "9bb00aa677447ea14b5eeb8882a7cd74165acbd71957c9dd38c98e1aeb7ec84f"
+          "sha256": "6f17b3da8481f6d71a28d32c4898adc06c45cf784e49db26dca981063d158fe7"
         }
       ],
-      "reviewDigest": "e1f4689e4d027f34601ac79c21ad0b5df26af3ab0764c7bf15c8cf7ed7ea1d0e",
+      "reviewDigest": "f80ffcce38fe97c1e922ef78a9b56bbc7197fd23785dc7a61d1e24532f8694ce",
       "appliesTo": "unreleased",
       "reviewStatus": "unreviewed"
     },
@@ -142,10 +142,10 @@
         },
         {
           "path": "website/src/content/docs/getting-started/choose-setup.md",
-          "sha256": "620c118fe2c3e72283687f9098598f8519188f97c0e4f64428f4f04f86e765ff"
+          "sha256": "1f3a8eb96d62a6b487b9d4aa06eff3131cbf0fb35242f855a209725814f1535b"
         }
       ],
-      "reviewDigest": "2675933628509d27497820125658e2419b2ac0a24729cc4a48661bd75dd81025",
+      "reviewDigest": "d533683cb5829c9b1683cb731d658e68bc15a1422f5ddbf5a4de07f59f490636",
       "appliesTo": "unreleased",
       "reviewStatus": "unreviewed"
     },
@@ -195,10 +195,10 @@
       "sources": [
         {
           "path": "website/src/content/docs/getting-started/first-five-minutes.md",
-          "sha256": "68a03b4806c4669b7ccde647e6af591b7ca8613f85e60c6f338b32f577c757b4"
+          "sha256": "a782aa85ba9a05f73541c32ace2027f1a3fbfd4769dde41a628a26f7f879d958"
         }
       ],
-      "reviewDigest": "e981183c73074869630f5c6a34c9b2e42d2850b8f7cd77456155e3e10bcabdc9",
+      "reviewDigest": "0212b5589fc0bf8d0b88b9992240e11d009c3b3c85e6aad0e3c830a882903a3f",
       "appliesTo": "unreleased",
       "reviewStatus": "unreviewed"
     },
@@ -218,7 +218,7 @@
         },
         {
           "path": "skills-files/agentic-sdd-implement/SKILL.md",
-          "sha256": "1c4c6c260f5e5219c87224c2cfeb867968cf16372a7ee4f608dcb36774a8776b"
+          "sha256": "d886188a68bbc6a29a8638c07485670dc267fb27965e9b7cae38369033de0724"
         },
         {
           "path": "skills-files/agentic-sdd-router/references/workflow-policy.md",
@@ -234,10 +234,10 @@
         },
         {
           "path": "website/src/content/docs/tutorials/direct-fix.md",
-          "sha256": "087f6516ba915fcc8bc583bfa4eb98851b41c3c49b5afb5e27e707db68d107f0"
+          "sha256": "49b34028aea353b9fa7b15d6267f57c0351f1d140c71c73469188bbbbdbd7446"
         }
       ],
-      "reviewDigest": "1d5bbb34b9c58fce20af7363ad934fd188aefc066e060d3767cb392de2a193e7",
+      "reviewDigest": "b09b3075ff86e0f87a5605fc6156f540f13cba19e5b7be2ad7d469fc6efb62b5",
       "appliesTo": "unreleased",
       "reviewStatus": "unreviewed"
     },
@@ -253,7 +253,7 @@
       "sources": [
         {
           "path": "skills-files/agentic-sdd-implement/SKILL.md",
-          "sha256": "1c4c6c260f5e5219c87224c2cfeb867968cf16372a7ee4f608dcb36774a8776b"
+          "sha256": "d886188a68bbc6a29a8638c07485670dc267fb27965e9b7cae38369033de0724"
         },
         {
           "path": "skills-files/agentic-sdd-router/SKILL.md",
@@ -269,10 +269,10 @@
         },
         {
           "path": "website/src/content/docs/tutorials/first-feature.md",
-          "sha256": "8a0d78ac7cbc7dfbc138bcfca3a29034601fd9c588637e884b2dcd583d4c66c4"
+          "sha256": "d1eca3881a93f67401b27b30665c20b4990ed00e603ab10f8fc65dd4be96a1b7"
         }
       ],
-      "reviewDigest": "cdd52257b372f5d9526d2de0e7ac93f2afecf49533dc55373a4287b9029c452e",
+      "reviewDigest": "1fd539232c89e69bd7f0335d809b1a90a4aa5968f14f57fdda1ab0dbf14a03d5",
       "appliesTo": "unreleased",
       "reviewStatus": "unreviewed"
     },
@@ -320,7 +320,7 @@
         },
         {
           "path": "opencode-pack/routing.md",
-          "sha256": "9a982d74f5fbb12bbcd34ae782c9447dfa13d34dae445ec49710fa238ed1db87"
+          "sha256": "573db1a1e8742f8e54980a180f02e9b97420f200057dc125ff99696fdca798df"
         },
         {
           "path": "opencode-pack/skills/agentic-sdd-orchestrate/references/dispatch-contract.md",
@@ -332,10 +332,10 @@
         },
         {
           "path": "website/src/content/docs/tutorials/specialists.md",
-          "sha256": "8f0790940ee0138d3f6aa61abb493530e04f7a1968dbb58b785365c4ab53490d"
+          "sha256": "7fc0ddd15f43adc538b5f0ba0bba4f9cf31f8f7e609b9042e62bd8b7124d204b"
         }
       ],
-      "reviewDigest": "98f9afaaea3dcf781bcc41e2df64dc5a7d9a98abccfdb474311bbb01f1d5506e",
+      "reviewDigest": "2e8cb4e96b17d13fed4c0f737dc0f86595849a9082affc8a7302e0132967496d",
       "appliesTo": "unreleased",
       "reviewStatus": "unreviewed"
     },
@@ -388,10 +388,10 @@
         },
         {
           "path": "website/src/content/docs/tutorials/research-and-debugging.md",
-          "sha256": "4f9f37edbde303c6b9fa0e9e9321ee37458f8768f912bf31b5bcd0bc1b26ee80"
+          "sha256": "346b8c310fb614473bcc0057bb43ecdbcd7928d5334c44a28b3c0c78e4ff7024"
         }
       ],
-      "reviewDigest": "c418f1866dceb938626dc8351896cfd9a37f2731aaa37ff6624b0072886d7442",
+      "reviewDigest": "b5d9015cdbf3189ebbd25c278d13befd77c3756b85991d8c5cfe4a16fb240343",
       "appliesTo": "unreleased",
       "reviewStatus": "unreviewed"
     },
@@ -411,10 +411,10 @@
         },
         {
           "path": "website/src/content/docs/how-to/skills.md",
-          "sha256": "8b16bbf25f9e0bcabc09daa22e755aedc40f40993961d4d876473ad4c8615fc5"
+          "sha256": "21cd37b77c29d845835ccdff00530113d25b0a4b27febd7c797682fbef00a7a1"
         }
       ],
-      "reviewDigest": "b943c9564720c13bab94ba5e21cf200c3c34b82cf460943d67eeaa1bdb7ab4a7",
+      "reviewDigest": "0a5e0611d230e9d644e33511141f4d3248e0923bf325ce770f16a796925cd528",
       "appliesTo": "unreleased",
       "reviewStatus": "unreviewed"
     },
@@ -491,11 +491,11 @@
         },
         {
           "path": "opencode-pack/README.md",
-          "sha256": "818555a696a6f8572d25fc6966810de284178280ba6a189bd9ed68eeb2375445"
+          "sha256": "80d4548ee1ec8ebb85352d7bc71490fe75a1d54f305c404e8c885db33d94c802"
         },
         {
           "path": "opencode-pack/routing.md",
-          "sha256": "9a982d74f5fbb12bbcd34ae782c9447dfa13d34dae445ec49710fa238ed1db87"
+          "sha256": "573db1a1e8742f8e54980a180f02e9b97420f200057dc125ff99696fdca798df"
         },
         {
           "path": "opencode-pack/skills/agentic-sdd-orchestrate/SKILL.md",
@@ -519,10 +519,10 @@
         },
         {
           "path": "website/src/content/docs/how-to/orchestration.md",
-          "sha256": "2d9bd904a3e05af04337bec8dfb5bfc26372d40a41dc67501896bd800ed37c5a"
+          "sha256": "282d95cea49a0dd507459a5ef045f4527a7120b8e1fee20247f37c93966f2d20"
         }
       ],
-      "reviewDigest": "35766f25716d734ea79a1519cdb452061cf3317a3b3582b9c607239aeac1da37",
+      "reviewDigest": "6cbf8fdebb988ecfa2da3ee7e7128fa0e8050cfdbeb5861c7fc3357a53169652",
       "appliesTo": "unreleased",
       "reviewStatus": "unreviewed"
     },
@@ -687,7 +687,7 @@
         },
         {
           "path": "opencode-pack/routing.md",
-          "sha256": "9a982d74f5fbb12bbcd34ae782c9447dfa13d34dae445ec49710fa238ed1db87"
+          "sha256": "573db1a1e8742f8e54980a180f02e9b97420f200057dc125ff99696fdca798df"
         },
         {
           "path": "skills-files/agentic-sdd-bootstrap/SKILL.md",
@@ -699,10 +699,10 @@
         },
         {
           "path": "website/src/content/docs/how-to/customization.md",
-          "sha256": "dd20416e70ce34f8cab90b867689c0c0dece4c46a2dfe9a76d7634eb40ca48b3"
+          "sha256": "8faea8f55931e477577ffcb8047775b3c821d10ba15db29fee44119b632b64a3"
         }
       ],
-      "reviewDigest": "300b0c12d5c87cefc58675ed736734236eefc9910383a022d82d4f8d3d99628a",
+      "reviewDigest": "4d84ce61fe023997e1675813e66b12a2aeefae4d38bdb3ded174f2a1004b3629",
       "appliesTo": "unreleased",
       "reviewStatus": "unreviewed"
     },
@@ -1002,7 +1002,11 @@
         },
         {
           "path": "skills-files/agentic-sdd-implement/SKILL.md",
-          "sha256": "1c4c6c260f5e5219c87224c2cfeb867968cf16372a7ee4f608dcb36774a8776b"
+          "sha256": "d886188a68bbc6a29a8638c07485670dc267fb27965e9b7cae38369033de0724"
+        },
+        {
+          "path": "skills-files/agentic-sdd-lean-implementation/SKILL.md",
+          "sha256": "6afc74e513e708d57befb34c99ca3b373dd3dcef5262d9fc16d2a3cb83540e2b"
         },
         {
           "path": "skills-files/agentic-sdd-plan/SKILL.md",
@@ -1054,10 +1058,10 @@
         },
         {
           "path": "website/src/content/docs/reference/skills.md",
-          "sha256": "fdd9ffd7006f3638e57aa684531b8e4a5df1dcc36dee1956dec3a8a8769083a3"
+          "sha256": "0eec96092f29844dabbc45a575f7e15b29a4fe907670550c7366ebc0fa06720e"
         }
       ],
-      "reviewDigest": "f2dc80f8f8ea5bd6b390d549eaedb4a129b95642ee08108b8b634d2167469ae4",
+      "reviewDigest": "95d34eeda51dc22adc077057c413d37c83fe0fd3da572bc8129a4bbdcc25ec6e",
       "appliesTo": "unreleased",
       "reviewStatus": "unreviewed",
       "generatedSections": [
@@ -1076,6 +1080,7 @@
             "skills-files/agentic-sdd-grilling/SKILL.md",
             "skills-files/agentic-sdd-handoff/SKILL.md",
             "skills-files/agentic-sdd-implement/SKILL.md",
+            "skills-files/agentic-sdd-lean-implementation/SKILL.md",
             "skills-files/agentic-sdd-plan/SKILL.md",
             "skills-files/agentic-sdd-questionnaire/SKILL.md",
             "skills-files/agentic-sdd-research-spec/SKILL.md",
@@ -1134,7 +1139,7 @@
         },
         {
           "path": "opencode-pack/README.md",
-          "sha256": "818555a696a6f8572d25fc6966810de284178280ba6a189bd9ed68eeb2375445"
+          "sha256": "80d4548ee1ec8ebb85352d7bc71490fe75a1d54f305c404e8c885db33d94c802"
         },
         {
           "path": "opencode-pack/adapters/sdd-plan-9r.md",
@@ -1218,7 +1223,7 @@
         },
         {
           "path": "opencode-pack/routing.md",
-          "sha256": "9a982d74f5fbb12bbcd34ae782c9447dfa13d34dae445ec49710fa238ed1db87"
+          "sha256": "573db1a1e8742f8e54980a180f02e9b97420f200057dc125ff99696fdca798df"
         },
         {
           "path": "opencode-pack/skills/agentic-sdd-orchestrate/references/failure-and-reconciliation.md",
@@ -1237,7 +1242,7 @@
           "sha256": "0b80d2bd139e89ce82f85953513cceb4af136d06e2c68fd030cbe6f541d6c541"
         }
       ],
-      "reviewDigest": "9e1fda0aeaf014a04dcbc614f8c0a916eff999e95cb17dbbc111aa5ccb91942d",
+      "reviewDigest": "be3df3f8845370de141e681adf4cc701adec4f25fad5ec6a6bf0612aa616f491",
       "appliesTo": "unreleased",
       "reviewStatus": "unreviewed",
       "generatedSections": [
@@ -1745,10 +1750,10 @@
         },
         {
           "path": "website/src/content/docs/architecture/overview.md",
-          "sha256": "6f27adf3f02fed80424e70455f7b86f0ae90d0bdd9e9bc09b43b3c4909b332ad"
+          "sha256": "7b1dac0700466fa90390e7e3163e14616cc2148f81e0bbda56cf7c8da0e8aa53"
         }
       ],
-      "reviewDigest": "d026683d03056cbffab1bd9d0f8a886c513a92fb5f4503e4118797c04d5b0c81",
+      "reviewDigest": "a12ffc2521c6eba6e8fd029eb43910189b5ba4c252769adc00ebc58d53b339ac",
       "appliesTo": "unreleased",
       "reviewStatus": "unreviewed"
     },
@@ -1864,18 +1869,18 @@
         },
         {
           "path": "opencode-pack/README.md",
-          "sha256": "818555a696a6f8572d25fc6966810de284178280ba6a189bd9ed68eeb2375445"
+          "sha256": "80d4548ee1ec8ebb85352d7bc71490fe75a1d54f305c404e8c885db33d94c802"
         },
         {
           "path": "opencode-pack/routing.md",
-          "sha256": "9a982d74f5fbb12bbcd34ae782c9447dfa13d34dae445ec49710fa238ed1db87"
+          "sha256": "573db1a1e8742f8e54980a180f02e9b97420f200057dc125ff99696fdca798df"
         },
         {
           "path": "website/src/content/docs/architecture/workflows.md",
-          "sha256": "6c8db3f1e88446571fe032f51f6c450997ab0697af45bb8402fbc3d817183f87"
+          "sha256": "f7dc0c08e057dd0a9b769972929f8aed9f66ac911fffdadd7043c3476469b71b"
         }
       ],
-      "reviewDigest": "dbafb8462ae3483571cca79b7ea94170d2a8193a710be9878dfd00b9d602d283",
+      "reviewDigest": "af58ad7615d341d7696a05a27ca9866b257ea1435b1b9968ba7ad1f4f871cf11",
       "appliesTo": "unreleased",
       "reviewStatus": "unreviewed"
     },
@@ -1963,18 +1968,18 @@
         },
         {
           "path": "internal/skillsync/package_test.go",
-          "sha256": "4fa0186771f5d302ade8fd411441db051f4533181dd5d33436a0a9c71fb079c1"
+          "sha256": "43fcf50297b8db66ddc12ee7deded4f9c2a64ff9762ec38d8f7d8a45f7f34129"
         },
         {
           "path": "opencode-pack/routing.md",
-          "sha256": "9a982d74f5fbb12bbcd34ae782c9447dfa13d34dae445ec49710fa238ed1db87"
+          "sha256": "573db1a1e8742f8e54980a180f02e9b97420f200057dc125ff99696fdca798df"
         },
         {
           "path": "website/src/content/docs/operations/known-limitations.md",
           "sha256": "b7385f6575c01abe609b131d6b05de03a111875cc621547cd89fc00bb192bf13"
         }
       ],
-      "reviewDigest": "ce59caf16800cf56782959cc93df52b100ef4b4bfb4d859eb4c897179f335fbb",
+      "reviewDigest": "1517b2903b63060bbd09e14cf949b19f8caeff4dc8fcaec93a448fe8a9b574ff",
       "appliesTo": "unreleased",
       "reviewStatus": "unreviewed"
     },
@@ -2080,14 +2085,14 @@
         },
         {
           "path": "opencode-pack/README.md",
-          "sha256": "818555a696a6f8572d25fc6966810de284178280ba6a189bd9ed68eeb2375445"
+          "sha256": "80d4548ee1ec8ebb85352d7bc71490fe75a1d54f305c404e8c885db33d94c802"
         },
         {
           "path": "website/src/content/docs/security/trust.md",
           "sha256": "b98f9152d594b935daa45c757734b8235c8b37586a9d3d6bfe36da11b6df9217"
         }
       ],
-      "reviewDigest": "dd18e3b85641deb204a18920e18cca047ed21ec93b90e4a578ffbb32b32edc33",
+      "reviewDigest": "44acfd19f1e4001f0d41fbf2918ba4008b4953b30ceb8a9e697823bd9fe57130",
       "appliesTo": "unreleased",
       "reviewStatus": "unreviewed"
     },

@@ -126,6 +126,6 @@ Understand what a pass on that suite means—and what it does **not** mean:
 
 ## Next
 
-- Review the 18 core skills and `agentic-sdd-orchestrate` in [Skill catalog](../reference/skills.md).
+- Review the 19 core skills and `agentic-sdd-orchestrate` in [Skill catalog](../reference/skills.md).
 - Inspect the `asdx-core mcp` surface in [MCP reference](../reference/mcp.md) and [How to configure MCP](../how-to/mcp.md).
 - Inspect isolated check logging in [Execution reference](../reference/execution.md).

@@ -300,8 +300,8 @@ func TestSubsetSelectionWithOpenCodePack(t *testing.T) {
 			profileEntries++
 		}
 	}
-	if skillEntries != 19 || profileEntries != 14 {
-		t.Fatalf("subset pack inventory = %d skills, %d profiles; want 19 and 14", skillEntries, profileEntries)
+	if skillEntries != 20 || profileEntries != 14 {
+		t.Fatalf("subset pack inventory = %d skills, %d profiles; want 20 and 14", skillEntries, profileEntries)
 	}
 
 	var out bytes.Buffer
@@ -314,8 +314,8 @@ func TestSubsetSelectionWithOpenCodePack(t *testing.T) {
 	}
 	agentsSkills := filepath.Join(home, clientSubpath(t, "agents"))
 	entries, err := os.ReadDir(agentsSkills)
-	if err != nil || len(entries) != 19 {
-		t.Fatalf("selected client skill entries = %d, %v; want 19", len(entries), err)
+	if err != nil || len(entries) != 20 {
+		t.Fatalf("selected client skill entries = %d, %v; want 20", len(entries), err)
 	}
 	for _, client := range []string{"codex", "claude", "agy"} {
 		if _, err := os.Stat(filepath.Join(home, clientSubpath(t, client))); !os.IsNotExist(err) {
@@ -347,8 +347,8 @@ func TestSubsetSelectionWithOpenCodePack(t *testing.T) {
 	if !slices.Equal(m.OpenCodeTargets, []string{agentsDir}) {
 		t.Fatalf("subset pack opencode targets = %v", m.OpenCodeTargets)
 	}
-	if len(m.Entries) != 33 {
-		t.Fatalf("subset pack manifest entries = %d, want 33", len(m.Entries))
+	if len(m.Entries) != 34 {
+		t.Fatalf("subset pack manifest entries = %d, want 34", len(m.Entries))
 	}
 
 	// The subset pack backup also restores through the supported path.

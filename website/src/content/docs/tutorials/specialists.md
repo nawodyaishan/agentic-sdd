@@ -12,10 +12,10 @@ Before starting, review the core feature workflow (`tutorials/first-feature` in 
 Check what `--with-opencode` and `--opencode-free-first` select without touching your real configuration by passing `--home` pointing at an isolated temporary directory (`cmd/agentic-sdd/main.go`, `internal/skillsync/sync.go`):
 
 ```sh
-# 1. Core-only baseline (18 core skills, no agent profiles)
+# 1. Core-only baseline (19 core skills, no agent profiles)
 asdx-core preview --home /tmp/example-opencode-home
 
-# 2. Add the optional OpenCode pack (18 core skills + agentic-sdd-orchestrate + 14 profiles)
+# 2. Add the optional OpenCode pack (19 core skills + agentic-sdd-orchestrate + 14 profiles)
 asdx-core preview --with-opencode --home /tmp/example-opencode-home
 
 # 3. Include the 4 Free-first writer/test templates

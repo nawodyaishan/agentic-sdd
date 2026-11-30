@@ -33,7 +33,7 @@ asdx-core preview --home "$demo_home"
 
 - **Prerequisites:** `asdx-core` installed and on `PATH` (see [Installation](../getting-started/installation.md)). No AI provider credentials or network connection are needed.
 - **Effects:** Read-only. `asdx-core version` prints build metadata; `asdx-core preview --home "$demo_home"` inspects the empty temporary directory without creating skill files, backups, or logs.
-- **Expected result:** `version` exits `0` with version, commit, date, and Go version. `preview` exits `0` and lists the 18 core skills planned for the four client directories under `"$demo_home"` without writing files.
+- **Expected result:** `version` exits `0` with version, commit, date, and Go version. `preview` exits `0` and lists the 19 core skills planned for the four client directories under `"$demo_home"` without writing files.
 - **Cleanup:** Remove the empty temporary directory:
 
   ```sh

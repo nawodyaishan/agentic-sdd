@@ -47,7 +47,7 @@ Agentic-SDD separates three supported levels of profile customization (`internal
 
 | Mechanism | What it selects or changes | Source owner |
 |---|---|---|
-| Core only (CLI default) | 18 core skills only; leaves `~/.config/opencode/agents/` untouched | `skills-files/` |
+| Core only (CLI default) | 19 core skills only; leaves `~/.config/opencode/agents/` untouched | `skills-files/` |
 | `--with-opencode` (TUI default) | Adds `agentic-sdd-orchestrate` and the 14 profiles in `opencode-pack/agents/` | `internal/skillsync/sync.go` |
 | `--with-opencode --opencode-free-first` | Overlays the 4 free-first writer/test templates (`sdd-implement-1`, `sdd-implement-2`, `sdd-test-implement-1`, `sdd-test-implement-2`); requires `--with-opencode` (otherwise exits `2`) | `opencode-pack/presets/free-first/` |
 | `fleet.json` schema v1 + `asdx-core fleet` | Maps personal instance IDs (`agent:<name>` or `preset:<name>`) across `agents/`, `adapters/`, and `presets/free-first/` with an optional `model` (`<provider>/<model>[#variant]`) or `enabled` flag | `internal/fleet/` |

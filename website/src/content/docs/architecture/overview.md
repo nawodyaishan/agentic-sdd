@@ -11,7 +11,7 @@ This page is the map. [`architecture/interfaces`](interfaces.md) covers the call
 
 | Component | Source | Responsibility |
 |---|---|---|
-| Embedded core assets | `skillsfiles.go` (`go:embed all:skills-files`) | 18 portable skills compiled into the binary |
+| Embedded core assets | `skillsfiles.go` (`go:embed all:skills-files`) | 19 portable skills compiled into the binary |
 | Embedded optional pack | `opencode_pack.go` (`go:embed all:opencode-pack`) | One orchestration skill, 14 agent profiles, four Free-first presets, two fleet-only adapters |
 | Embedded inert resources | `adapterfiles.go` | Inactive config and evidence-schema files; embedding installs nothing |
 | Installer engine | `internal/skillsync` | Source resolution, client destinations, planning, backup, staged write, rollback, restore, MCP transaction |

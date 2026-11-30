@@ -52,7 +52,7 @@ asdx-core preview --home "$demo_home"
 
 Bare `asdx-core --home "$demo_home"` behaves identically because `asdx-core` defaults to `preview` and never opens the terminal UI.
 
-**Effect:** Read-only. Reads the 18 core skills embedded in the binary (`skills-files/`) and inspects the four client directories under `"$demo_home"` (`~/.agents/skills`, `~/.codex/skills`, `~/.claude/skills`, `~/.gemini/antigravity-cli/skills`). Creates **no** directories, skills, backups, or logs.
+**Effect:** Read-only. Reads the 19 core skills embedded in the binary (`skills-files/`) and inspects the four client directories under `"$demo_home"` (`~/.agents/skills`, `~/.codex/skills`, `~/.claude/skills`, `~/.gemini/antigravity-cli/skills`). Creates **no** directories, skills, backups, or logs.
 
 **Illustrative output (not a live capture from your machine):**
 

@@ -7,7 +7,7 @@ Agentic-SDD separates **how work is scoped and verified** from **which coding ag
 
 ## Skill
 
-A **skill** is a portable folder containing a `SKILL.md` instruction file (plus optional `references/` files). The **18 core skills** live in `skills-files/` and cover request routing, specification/plan/task drafting, implementation, debugging, verification review, architecture review, handoffs, and optional teaching.
+A **skill** is a portable folder containing a `SKILL.md` instruction file (plus optional `references/` files). The **19 core skills** live in `skills-files/` and cover request routing, specification/plan/task drafting, implementation, debugging, verification review, architecture review, handoffs, and optional teaching.
 
 - Skills work with **one main coding agent** by default—no extra agent runtime or subagent fleet is required.
 - Four core skills (`agentic-sdd-grill-me`, `agentic-sdd-handoff`, `agentic-sdd-teach`, and `agentic-sdd-wait-what`) set `disable-model-invocation: true`, meaning they run only when you explicitly ask for them.
