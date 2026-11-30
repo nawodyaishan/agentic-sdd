@@ -50,7 +50,7 @@ Use these skills for plain-language explanations, session transfers, or maintain
 
 | Skill | What it is for | Normative source |
 |---|---|---|
-| `agentic-sdd-teach` | Explicitly invoked: explains a requested concept or maintains a separately requested learning workspace. | [`skills-files/agentic-sdd-teach/SKILL.md`](../../../../../skills-files/agentic-sdd-teach/SKILL.md) |
+| `agentic-sdd-teach` | Explicitly invoked: explains a requested concept, or runs a separately agreed learning workspace with sourced HTML lessons, references and learning records. | [`skills-files/agentic-sdd-teach/SKILL.md`](../../../../../skills-files/agentic-sdd-teach/SKILL.md) |
 | `agentic-sdd-wait-what` | Explicitly invoked: restates the current proposal, progress, or decision in plain language. | [`skills-files/agentic-sdd-wait-what/SKILL.md`](../../../../../skills-files/agentic-sdd-wait-what/SKILL.md) |
 | `agentic-sdd-handoff` | Explicitly invoked: prepares a sanitized canonical-first handover record for the next session. | [`skills-files/agentic-sdd-handoff/SKILL.md`](../../../../../skills-files/agentic-sdd-handoff/SKILL.md) |
 | `agentic-sdd-writing-for-agents` | Writes or updates agent-consumed skills, instruction files, and references with clear triggers and completion criteria. | [`skills-files/agentic-sdd-writing-for-agents/SKILL.md`](../../../../../skills-files/agentic-sdd-writing-for-agents/SKILL.md) |
@@ -88,7 +88,7 @@ The optional `agentic-sdd-orchestrate` skill is installed only with `--with-open
 | `agentic-sdd-router` | yes | Route SDD intake and feature work through combined spec/plan/tasks approval, batched implementation and direct fixes. |
 | `agentic-sdd-spec` | yes | Draft a feature spec from the relevant SRS and roadmap sections as the first of three documents for one combined approval. |
 | `agentic-sdd-tasks` | yes | Draft ordered feature tasks and explicit execution batches, then present spec, plan and tasks for one combined approval. |
-| `agentic-sdd-teach` | no | Teach an explicitly requested concept with a focused explanation, or maintain a separately requested learning workspace. |
+| `agentic-sdd-teach` | no | Teach an explicitly requested concept with a focused explanation, or run a separately agreed learning workspace with sourced HTML lessons, references and learning records. |
 | `agentic-sdd-verification-review` | yes | Review a batch, direct fix or whole feature against requirements and engineering evidence; resolve findings within authority, and keep review-only requests non-mutating. |
 | `agentic-sdd-wait-what` | no | Re-explain the current proposal, progress or decision in plain language when explicitly asked. |
 | `agentic-sdd-writing-for-agents` | yes | Write or maintain agent-consumed skills, instruction files and references with precise triggers, progressive disclosure and observable completion criteria. |

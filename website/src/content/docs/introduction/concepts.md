@@ -75,7 +75,7 @@ The installer follows the same principle: `asdx-core` defaults to write-free `pr
 
 **Teaching is always optional.** When you want to learn while building—or want a plain-language recap of where things stand—you invoke an explicit-only skill:
 
-- `agentic-sdd-teach` explains a requested concept with a short example or practice question (and maintains a separate learning workspace only if you explicitly ask for one).
+- `agentic-sdd-teach` explains a requested concept with a short example or practice question. If you explicitly ask for persistent learning, it can instead run an agreed workspace at `docs/learning/<topic>/` (or outside the project) with sourced HTML lessons, references and learning records.
 - `agentic-sdd-wait-what` re-explains the current proposal, progress, and next decision in plain language without changing any files, tests, or approvals.
 
 Teaching never turns a working repository into mandatory coursework and never advances feature approval or batch state.

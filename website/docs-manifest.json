@@ -51,10 +51,10 @@
       "sources": [
         {
           "path": "website/src/content/docs/introduction/concepts.md",
-          "sha256": "6c0a4349f35e1ba83b5a033b7e421762b9d64d70680f93b4564bb20bef1bd7c9"
+          "sha256": "223229f22383a3c4599caafc8200609703eb805e437a6459e437c54bf1ef0a34"
         }
       ],
-      "reviewDigest": "b0507d9d0eb5f9d1f75fbe7f59ec424a0b03979fb3c7a97c8e39a44f3564415c",
+      "reviewDigest": "bf4be9608081a6adec19bfec1e707a95530195ce0e827da9218287f60a3ec96a",
       "appliesTo": "unreleased",
       "reviewStatus": "unreviewed"
     },
@@ -226,7 +226,7 @@
         },
         {
           "path": "skills-files/agentic-sdd-teach/SKILL.md",
-          "sha256": "25e9309cbdde4a79b76220a9bb3f3e267654ac75389d4b41cfb8adb3f9b2a67d"
+          "sha256": "afc0cf80a03286ac7b542df82246302000d01e91440d34565a64fab5d31a25f8"
         },
         {
           "path": "skills-files/agentic-sdd-verification-review/SKILL.md",
@@ -237,7 +237,7 @@
           "sha256": "087f6516ba915fcc8bc583bfa4eb98851b41c3c49b5afb5e27e707db68d107f0"
         }
       ],
-      "reviewDigest": "1d5bbb34b9c58fce20af7363ad934fd188aefc066e060d3767cb392de2a193e7",
+      "reviewDigest": "5cf89600a4a5c102b54b37ac60534feae0569a32fdcddfb2581566df861ab8e6",
       "appliesTo": "unreleased",
       "reviewStatus": "unreviewed"
     },
@@ -1030,7 +1030,7 @@
         },
         {
           "path": "skills-files/agentic-sdd-teach/SKILL.md",
-          "sha256": "25e9309cbdde4a79b76220a9bb3f3e267654ac75389d4b41cfb8adb3f9b2a67d"
+          "sha256": "afc0cf80a03286ac7b542df82246302000d01e91440d34565a64fab5d31a25f8"
         },
         {
           "path": "skills-files/agentic-sdd-verification-review/SKILL.md",
@@ -1054,10 +1054,10 @@
         },
         {
           "path": "website/src/content/docs/reference/skills.md",
-          "sha256": "fdd9ffd7006f3638e57aa684531b8e4a5df1dcc36dee1956dec3a8a8769083a3"
+          "sha256": "5b1695908dad0a0bc53fda4b3346c9424d34e1a572739f05ad21509c2336bf49"
         }
       ],
-      "reviewDigest": "f2dc80f8f8ea5bd6b390d549eaedb4a129b95642ee08108b8b634d2167469ae4",
+      "reviewDigest": "79a8b7b8061f88f24548b4e394e558a34f75c31592d34df8fd063c0fd3b9712d",
       "appliesTo": "unreleased",
       "reviewStatus": "unreviewed",
       "generatedSections": [

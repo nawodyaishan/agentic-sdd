@@ -123,7 +123,10 @@ See [decision meaning](../skills-files/agentic-sdd-router/references/human-input
 
 **Teaching is optional**, for example: “Explain this change with one example;
 do not create learning files.” The same engineering workflow still applies; a
-checkout does not become a course. See [teaching](../skills-files/agentic-sdd-teach/SKILL.md).
+checkout does not become a course. Persistent learning is a separate, explicitly
+agreed workspace at `docs/learning/<topic>/` or outside the project, with
+sourced HTML lessons and learning records rather than feature documents. See
+[teaching](../skills-files/agentic-sdd-teach/SKILL.md).
 
 For bugs, contribution checks and safe handling of sensitive reports, use
 [CONTRIBUTING](../CONTRIBUTING.md#reporting-bugs-and-security-concerns).

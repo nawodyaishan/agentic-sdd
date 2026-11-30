@@ -145,7 +145,7 @@ var teachingRegistry = []TeachingCard{
 	},
 	{
 		ID: "agentic-sdd-teach", DisplayName: "Concept Explainer", Kind: TeachingKindSkill, Group: "Learn/reflect",
-		Purpose: "Explain an explicitly requested concept, or maintain a separately requested learning workspace.",
+		Purpose: "Explain an explicitly requested concept, or run a separately agreed learning workspace with sourced lessons and records.",
 		When:    "You want to understand an idea rather than advance a feature.",
 		Example: "Use `agentic-sdd-teach` to explain how combined approval works in this project.",
 		Caveat:  TeachingSkillCaveat,
